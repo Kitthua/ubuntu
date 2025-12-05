@@ -1,0 +1,32 @@
+[Unit]
+Description=AI-Enhanced Ubuntu Server Management System
+Documentation=https://github.com/ai-server-management/docs
+After=network.target network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/ai-server-management
+Environment="PATH=/home/ubuntu/ai-server-management/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ExecStart=/home/ubuntu/ai-server-management/venv/bin/python3 src/main.py
+ExecReload=/bin/kill -HUP $MAINPID
+ExecStop=/bin/kill -TERM $MAINPID
+
+# Restart policy
+Restart=always
+RestartSec=10
+StartLimitInterval=60s
+StartLimitBurst=3
+
+# Security
+NoNewPrivileges=true
+PrivateTmp=true
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=ai-server-manager
+
+[Install]
+WantedBy=multi-user.target

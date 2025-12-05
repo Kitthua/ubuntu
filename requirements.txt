@@ -1,0 +1,73 @@
+# Core Python dependencies for AI-Enhanced Ubuntu Server Management System
+
+# Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+Flask-RESTful==0.3.10
+
+# Data Science & ML
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+scipy==1.11.2
+statsmodels==0.14.0
+
+# Machine Learning
+tensorflow==2.13.0
+torch==2.0.1
+xgboost==1.7.5
+
+# Data Processing
+python-dateutil==2.8.2
+pytz==2023.3
+
+# System Monitoring
+psutil==5.9.5
+GPUtil==1.4.0
+
+# Logging & Monitoring
+python-logging-loki==0.3.2
+prometheus-client==0.17.1
+
+# SSH/Remote Management
+paramiko==3.3.1
+fabric==3.2.2
+
+# API & HTTP
+requests==2.31.0
+aiohttp==3.8.5
+
+# Database
+sqlalchemy==2.0.20
+pymongo==4.5.0
+psycopg2-binary==2.9.7
+
+# Configuration
+python-dotenv==1.0.0
+pyyaml==6.0.1
+toml==0.10.2
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+pytest-mock==3.11.1
+
+# Code Quality
+black==23.7.0
+flake8==6.0.0
+pylint==2.17.5
+mypy==1.5.0
+
+# Security
+cryptography==41.0.3
+pycryptodome==3.18.0
+
+# Email
+python-daemon==3.0.1
+
+# Async
+asyncio==3.4.3
+
+# Documentation
+sphinx==7.1.2
+sphinx-rtd-theme==1.3.0
